@@ -37,3 +37,13 @@ vim.api.nvim_create_autocmd("BufReadPost", {
   end,
 })
 
+
+
+-- adding keymap for adding obsinda templates
+vim.keymap.set("n", "<leader>ot", "<cmd>Obsidian template<CR>", {
+	desc = "Insert Obsidian template"
+})
+
+vim.keymap.set("n", "<leader>oT", "<cmd>Obsidian new_from_template<CR>", {
+	desc = "New note from template"
+})

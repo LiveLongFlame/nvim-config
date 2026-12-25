@@ -61,6 +61,11 @@ return require('packer').startup(function(use)
 				  path = "~/notes",
 			  },
 		  },
+		  templates = {
+			  folder = "templates",
+			  date_format = "%d-%m-%Y",
+			  time_format = "%H:%M",
+		  },
 	  }
 
 
