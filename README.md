@@ -50,6 +50,7 @@ If you want to do it yourself:
 - CSV view
 - Flexoki theme
 - custom keymaps for terminal splits and file navigation
+- Obsiadain
 
 ## Useful keymaps
 
@@ -68,4 +69,5 @@ If you want to do it yourself:
 
 - `markdown-preview.nvim` expects Node/npm to be available.
 - `ripgrep` and `fd` improve Telescope search performance and are recommended.
+- Linux users need `xclip` (X11) or wl-clipboard (Wayland) for `:Obsidian paste_img`.
 - If you see plugin warnings after first install, restart Neovim and run `:PackerSync` once more.
